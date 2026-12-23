@@ -2,7 +2,13 @@
 .cpu cortex-m0plus
 .thumb
 
-.global video_out
+.global call
 .thumb_func
-video_out:
+exit:
+    
+
+syscall:
     cmp r0, #0
+    beq exit
+
+
